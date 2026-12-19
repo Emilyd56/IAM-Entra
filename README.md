@@ -1,4 +1,4 @@
-# IAM-Entra — Learning in Public
+# IAM-Entra : Learning in Public
 
 A 32-week Microsoft Entra ID and IAM engineering apprenticeship, built around **Asterlock Financial Technologies**, a fictional 250-employee fintech.
 
@@ -6,9 +6,7 @@ A 32-week Microsoft Entra ID and IAM engineering apprenticeship, built around **
 
 **Pace:** approximately 12–15 hours per week. Progress is competency-based: repeat exercises when needed. This is one evolving company simulation, not a reset each week.
 
-**Current position:** Week 1, Day 5 — roster troubleshooting prepared; investigation pending. **Days 1–4 completed.**
-
-Current work uses synthetic local data and a PowerShell authorization model. No live Entra tenant or application integration has been implemented yet. Exercises are guided and developed with AI assistance; completed checkboxes reflect the learning activity, not production experience.
+The curriculum progresses from synthetic local data and PowerShell models to tenant administration, application integration, governance, automation, and identity security. Exercises are guided and developed with AI assistance. Linked evidence distinguishes local simulations from live implementations; completed checkboxes reflect learning activities, not production experience.
 
 ## Condensed syllabus and daily progress
 
@@ -16,7 +14,7 @@ Checked = completed learning activity. Unchecked = pending or in progress. Sunda
 
 Each week follows **learn → build → automate → test → troubleshoot → integrate**, with an optional review day.
 
-### Phase I — Workforce identity foundations (Weeks 1–8)
+### Phase I : Workforce identity foundations (Weeks 1–8)
 
 <details open>
 <summary>Week 1 · IAM fundamentals and enterprise architecture</summary>
@@ -25,12 +23,11 @@ Each week follows **learn → build → automate → test → troubleshoot → i
 - [x] **Day 2:** Build the 250-person roster and responsibilities
 - [x] **Day 3:** Read and summarize the roster with PowerShell
 - [x] **Day 4:** Model and test allowed and denied access
-- [ ] **Day 5:** Investigate duplicate IDs and missing departments **(in progress)**
+- [ ] **Day 5:** Investigate duplicate IDs and missing departments
 - [ ] **Day 6:** Integrate repository, ticket ledger, architecture and handover
 - [ ] **Day 7:** Optional: explain concepts and review gaps
 
 Evidence: [learning journal](notes/week-01-learning-journal.md), [command reference](notes/powershell-reference.md), [roster script](scripts/Get-RosterSummary.ps1), and [25 access tests](fixtures/access-tests.csv).
-Day 6 remains pending: publishing early does not complete the ticket ledger and handover activities.
 
 </details>
 
@@ -125,7 +122,7 @@ Day 6 remains pending: publishing early does not complete the ticket ledger and 
 
 </details>
 
-### Phase II — Applications and hybrid identity (Weeks 9–15)
+### Phase II : Applications and hybrid identity (Weeks 9–15)
 
 <details>
 <summary>Week 9 · SAML and enterprise SSO</summary>
@@ -218,7 +215,7 @@ Day 6 remains pending: publishing early does not complete the ticket ledger and 
 
 </details>
 
-### Phase III — Identity governance (Weeks 16–20)
+### Phase III : Identity governance (Weeks 16–20)
 
 <details>
 <summary>Week 16 · Joiner, mover and leaver lifecycle</summary>
@@ -285,7 +282,7 @@ Day 6 remains pending: publishing early does not complete the ticket ledger and 
 
 </details>
 
-### Phase IV — Identity engineering (Weeks 21–27)
+### Phase IV : Identity engineering (Weeks 21–27)
 
 <details>
 <summary>Week 21 · Identity logging and monitoring</summary>
@@ -378,7 +375,7 @@ Day 6 remains pending: publishing early does not complete the ticket ledger and 
 
 </details>
 
-### Phase V — AI-agent identity (Weeks 28–29)
+### Phase V : AI-agent identity (Weeks 28–29)
 
 <details>
 <summary>Week 28 · Microsoft Entra Agent ID</summary>
@@ -406,7 +403,7 @@ Day 6 remains pending: publishing early does not complete the ticket ledger and 
 
 </details>
 
-### Phase VI — Identity security auditing (Weeks 30–32)
+### Phase VI : Identity security auditing (Weeks 30–32)
 
 <details>
 <summary>Week 30 · Identity security assessment and effective permission graphs</summary>
@@ -497,5 +494,3 @@ Helpdesk-only authority grants no expense-data access. Unknown requests default 
 ## Publishing scope
 
 Only fictional fixtures, reviewed scripts, learning notes, and sanitized evidence belong here. Credentials, tokens, private keys, raw tenant exports, and Terraform state must remain outside the public repository. The ignore file is a precaution, not a substitute for reviewing each commit.
-
-Next: complete the Day 5 roster investigation, record the root cause and repair, and retest the data before moving on to Week 1 integration.
