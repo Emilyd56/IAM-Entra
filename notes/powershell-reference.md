@@ -164,9 +164,9 @@ The subsequent import error and total of zero did not mean the CSV had been empt
 
 If execution policy blocks the script, retain the exact error for troubleshooting before changing settings.
 
-## Day 5: roster troubleshooting (in progress)
+## Day 5: roster troubleshooting
 
-Practice file: `fixtures/hr-roster-practice.csv`. The original `fixtures/hr-roster.csv` remains the clean reference for this exercise. The practice file contains 250 rows with one duplicate employee-ID group and one missing department. Finding and repairing these errors is the learner's task; it is not yet complete.
+Practice file: `fixtures/hr-roster-practice.csv`. The original `fixtures/hr-roster.csv` is the clean reference for this exercise. The practice file originally contained 250 rows with one duplicate employee-ID group and one missing department. Both defects have now been repaired and verified after reloading. The earlier broken file remains in Git history.
 
 ```powershell
 $practiceEmployees = @(Import-Csv -LiteralPath '.\fixtures\hr-roster-practice.csv' -ErrorAction Stop)
@@ -178,6 +178,95 @@ $practiceEmployees |
 ```
 
 The import loads the practice records without changing the CSV. Counting confirms 250 rows but does not prove uniqueness or completeness. Grouping by employee ID and filtering for counts greater than one finds duplicated identifiers. `-gt` means greater than. Here `Name` is the grouped employee ID, and `Count` is the number of rows using it.
+
+### Inspect the duplicate and compare with the baseline
+
+```powershell
+$practiceEmployees |
+    Where-Object { $_.employeeId -eq 'ENG-109' } |
+    Format-Table employeeId, firstName, lastName, department, jobTitle, managerId -AutoSize
+
+$baselineEmployees = @(
+    Import-Csv -LiteralPath '.\fixtures\hr-roster.csv' -ErrorAction Stop
+)
+$baselineEmployees |
+    Where-Object {
+        $_.lastName -eq 'Adams' -and
+        $_.firstName -in @('Emerson', 'Finley')
+    } |
+    Format-Table employeeId, firstName, lastName, department -AutoSize
+```
+
+Before repair, ENG-109 identified both Emerson and Finley. The baseline identified Finley as ENG-110. `-in` checks membership in a collection of values. Names located candidate records here; names alone would not establish identity in a real HR investigation.
+
+### Correct the selected object in memory
+
+Historical repair commands below expect the original broken practice state. After repair, the selector returns zero and the guard stops the change.
+
+```powershell
+$recordToFix = @(
+    $practiceEmployees | Where-Object {
+        $_.employeeId -eq 'ENG-109' -and
+        $_.firstName -eq 'Finley' -and
+        $_.lastName -eq 'Adams'
+    }
+)
+if ($recordToFix.Count -ne 1) { throw 'Expected exactly one affected record.' }
+$recordToFix[0].employeeId = 'ENG-110'
+```
+
+The assignment modifies the selected object in `$practiceEmployees`. It does not write the CSV. The guard enforces the single-record check performed manually during the lesson.
+
+### Locate and repair the missing department
+
+```powershell
+$practiceEmployees |
+    Where-Object { [string]::IsNullOrWhiteSpace($_.department) } |
+    Format-Table employeeId, firstName, lastName, department -AutoSize
+
+$baselineEmployees |
+    Where-Object { $_.employeeId -eq 'PRD-110' } |
+    Format-Table employeeId, firstName, lastName, department -AutoSize
+
+$departmentRecord = @(
+    $practiceEmployees | Where-Object { $_.employeeId -eq 'PRD-110' }
+)
+if ($departmentRecord.Count -ne 1) { throw 'Expected exactly one employee.' }
+$departmentRecord[0].department = 'Product'
+```
+
+`IsNullOrWhiteSpace()` detects missing, empty, or whitespace-only values. The department was restored from the baseline, not inferred from the employee ID.
+
+### Validate, save, reload, and validate again
+
+```powershell
+$duplicateIds = @(
+    $practiceEmployees | Group-Object employeeId | Where-Object { $_.Count -gt 1 }
+)
+$missingDepartments = @(
+    $practiceEmployees | Where-Object { [string]::IsNullOrWhiteSpace($_.department) }
+)
+[pscustomobject]@{
+    TotalEmployees = $practiceEmployees.Count
+    DuplicateIdGroups = $duplicateIds.Count
+    MissingDepartments = $missingDepartments.Count
+}
+```
+
+Expected and learner-observed result: 250, 0, 0. After confirming those values, save only the practice file:
+
+```powershell
+$practiceEmployees |
+    Export-Csv -LiteralPath '.\fixtures\hr-roster-practice.csv' -Encoding utf8
+
+$practiceEmployees = @(
+    Import-Csv -LiteralPath '.\fixtures\hr-roster-practice.csv' -ErrorAction Stop
+)
+```
+
+`Export-Csv` writes the objects to disk, replacing the specified practice CSV. `-Encoding utf8` specifies the text encoding. Rerun the validation block after reloading to check the persisted data; the learner confirmed 250, 0, 0 again.
+
+The earlier `-NoTypeInformation` argument produced an obsolete-parameter warning in the learner's PowerShell version. Type information is omitted by default there, so the argument is unnecessary. The warning was not an export failure.
 
 ## Day 4: local access model
 

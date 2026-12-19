@@ -23,7 +23,7 @@ Each week follows **learn → build → automate → test → troubleshoot → i
 - [x] **Day 2:** Build the 250-person roster and responsibilities
 - [x] **Day 3:** Read and summarize the roster with PowerShell
 - [x] **Day 4:** Model and test allowed and denied access
-- [ ] **Day 5:** Investigate duplicate IDs and missing departments
+- [x] **Day 5:** Investigate duplicate IDs and missing departments
 - [ ] **Day 6:** Integrate repository, ticket ledger, architecture and handover
 - [ ] **Day 7:** Optional: explain concepts and review gaps
 
@@ -475,7 +475,7 @@ Both scripts read local files. An `Allow` decision does not actually submit or a
 - [PowerShell reference](notes/powershell-reference.md): commands, explanations, and troubleshooting notes.
 - [Week 1 learning journal](notes/week-01-learning-journal.md): concepts, exercises, evidence, and open work.
 - [HR roster](fixtures/hr-roster.csv): clean synthetic baseline.
-- [Practice roster](fixtures/hr-roster-practice.csv): intentionally contains errors for Day 5; not a valid provisioning input.
+- [Practice roster](fixtures/hr-roster-practice.csv): repaired Day 5 exercise; findings and verification are recorded in the learning journal.
 - [Personas](fixtures/access-personas.csv): explicitly assigned local roles and approval scope.
 - [Expenses](fixtures/expenses.csv): synthetic resource owners, statuses, and eligibility.
 - [Access tests](fixtures/access-tests.csv): requests and expected decisions, separate from policy facts.

@@ -49,8 +49,17 @@ Evidence:
 
 This demonstrates local decision-model behavior only. It does not test authentication, token validation, Entra policy, actual resource requests, or persistence of expense actions.
 
-## Day 5: prepared, not completed
+## Day 5: roster troubleshooting completed
 
-A separate practice roster has 250 rows with one duplicated employee-ID group and one blank department. The clean HR roster remains unchanged. The learner's investigation, correction, and retest are still pending.
+A separate practice roster was seeded with one duplicated employee-ID group and one blank department. The learner investigated and repaired it using the clean roster as the authoritative reference for this exercise. The original roster remains unchanged.
 
-Planned evidence: identify affected records, compare with the clean reference, explain why source authority and stable IDs matter, repair the practice copy, and verify uniqueness/completeness and department totals.
+| Finding | Evidence and repair |
+|---|---|
+| ENG-109 appeared twice | Emerson Adams and Finley Adams shared the ID. The clean reference showed Emerson as ENG-109 and Finley as ENG-110. Only Finley's ID was corrected. |
+| PRD-110 had no department | The clean reference showed Cameron Carter in Product. The missing department was restored from that record rather than inferred from the ID prefix. |
+
+These were deliberately introduced data defects, not a diagnosed failure of a live HR integration. Duplicate identifiers could cause incorrect identity matching; missing attributes could affect access assignments. A correct total row count alone detects neither problem.
+
+The learner selected each affected object, confirmed a single match, edited it in memory, and exported only the practice CSV. After reimporting the saved file, the learner confirmed 250 records, zero duplicated-ID groups, and zero missing departments. A subsequent repository check confirmed all practice records match the clean reference, including department totals. Git records the two corrected fields and preserves the earlier broken version.
+
+During export, the learner's PowerShell reported that `-NoTypeInformation` is obsolete because type information is omitted by default. This warning did not mean export failed. The reference now uses `Export-Csv -Encoding utf8` for the current terminal.
