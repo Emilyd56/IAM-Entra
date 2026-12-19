@@ -24,7 +24,7 @@ Each week follows **learn → build → automate → test → troubleshoot → i
 - [x] **Day 3:** Read and summarize the roster with PowerShell
 - [x] **Day 4:** Model and test allowed and denied access
 - [x] **Day 5:** Investigate duplicate IDs and missing departments
-- [ ] **Day 6:** Integrate repository, ticket ledger, architecture and handover
+- [x] **Day 6:** Integrate repository, ticket ledger, architecture and handover
 - [ ] **Day 7:** Optional: explain concepts and review gaps
 
 Evidence: [learning journal](notes/week-01-learning-journal.md), [command reference](notes/powershell-reference.md), [roster script](scripts/Get-RosterSummary.ps1), and [25 access tests](fixtures/access-tests.csv).

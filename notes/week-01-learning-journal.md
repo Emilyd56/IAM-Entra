@@ -64,8 +64,10 @@ The learner selected each affected object, confirmed a single match, edited it i
 
 During export, the learner's PowerShell reported that `-NoTypeInformation` is obsolete because type information is omitted by default. This warning did not mean export failed. The reference now uses `Export-Csv -Encoding utf8` for the current terminal.
 
-## Day 6: organization and handover in progress
+## Day 6: organization and guided handover completed
 
 Prepared an [evidence index](../evidence/week-01/README.md), [ticket ledger](../tickets/README.md), and [architecture document](../architecture/week-01-identity-model.md). The assistant captured a fresh run of the summary, 25 access tests, and roster comparison with time and source-commit metadata. These captures are distinct from the learner-reported earlier exercises.
 
-The architecture explicitly separates the implemented local model from planned Entra and application integrations. AFT-IAM-001 remains open and the Day 6 checkbox remains unchecked until learner review and handover are completed.
+The architecture explicitly separates the implemented local model from planned Entra and application integrations. The learner reviewed the file map and completed a supported handover through short explanations and multiple-choice checks. Coaching reinforced that personas define roles, test CSVs define expectations, captured outputs show observations, the evidence index links claims to results, and tickets record purpose and closure.
+
+The learner correctly explained that reloading verifies saved repairs and selected the accurate final summary: synthetic roster and local access model verified; live Entra and application enforcement untested. Day 6 is complete and AFT-IAM-001 is closed for this guided exercise at foundation level. This is not an independently delivered professional handover or practitioner assessment. Optional Day 7 review remains pending.

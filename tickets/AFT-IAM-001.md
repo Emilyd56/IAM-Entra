@@ -7,7 +7,7 @@
 | Intended reviewers | HR for employment facts; Security and application/Finance owners for modeled access rules |
 | Approval record | No external approval obtained; requirements are exercise assumptions |
 | Scope | Synthetic CSV records, local PowerShell scripts, and documentation |
-| Status | In progress: learner review and Day 6 handover pending |
+| Status | Closed for the guided Week 1 exercise; foundation level |
 
 ## Business requirement
 
@@ -50,8 +50,8 @@ The access function does not change expense state, so there are no resource-side
 
 - [x] Organize the local artifacts and capture fresh verification output.
 - [x] Document current and planned architecture separately.
-- [ ] Learner reviews the evidence and explains the identity/access flow.
-- [ ] Learner presents a short business handover including limits and next steps.
-- [ ] Record reviewer outcome, completion status, and proficiency after the handover.
+- [x] Learner reviews the evidence and identity/access flow with guided questions.
+- [x] Learner completes a supported handover covering built artifacts, verification, limits, and next steps.
+- [x] Record reviewer outcome, completion status, and proficiency after the handover.
 
-Prepared documents alone do not complete the learner's handover. No independent engineering proficiency is claimed by this ticket.
+The learner described the roster and repairs in their own words, explained why reloading verifies persistence, and completed multiple-choice checks distinguishing roles, results, evidence, and planned architecture. The handover required coaching on expected versus observed results and local-model versus live-service claims. Outcome: guided foundation-level completion, not independent practitioner or engineering proficiency. This closes the local learning exercise, not a production change or external stakeholder approval. Optional Day 7 review remains available.
