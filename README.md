@@ -474,6 +474,9 @@ Both scripts read local files. An `Allow` decision does not actually submit or a
 
 - [PowerShell reference](notes/powershell-reference.md): commands, explanations, and troubleshooting notes.
 - [Week 1 learning journal](notes/week-01-learning-journal.md): concepts, exercises, evidence, and open work.
+- [Week 1 evidence index](evidence/week-01/README.md): captured results, provenance, and reproducible checks.
+- [Ticket ledger](tickets/README.md): requirements, findings, verification, and closure status.
+- [Identity architecture](architecture/week-01-identity-model.md): implemented local model and planned Entra integration.
 - [HR roster](fixtures/hr-roster.csv): clean synthetic baseline.
 - [Practice roster](fixtures/hr-roster-practice.csv): repaired Day 5 exercise; findings and verification are recorded in the learning journal.
 - [Personas](fixtures/access-personas.csv): explicitly assigned local roles and approval scope.

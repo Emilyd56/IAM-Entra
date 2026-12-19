@@ -1,0 +1,17 @@
+Week 1 local verification
+Captured UTC: 2026-12-19T18:28:49Z
+Verified source commit: eca278d53d4da293dd402f5ab139a4bccd4405b4
+Captured by: assistant during guided Day 6 organization
+Runner PowerShell: 7.6.9
+Scope: synthetic local files only; no Entra or application requests.
+
+Checks: count, unique IDs, duplicate groups, blank departments, and all-field baseline comparison.
+
+BaselineRecords             : 250
+BaselineUniqueIds           : 250
+BaselineDuplicateIdGroups   : 0
+BaselineMissingDepartments  : 0
+PracticeRecords             : 250
+PracticeDuplicateIdGroups   : 0
+PracticeMissingDepartments  : 0
+PracticeBaselineDifferences : 0

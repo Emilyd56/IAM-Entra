@@ -166,6 +166,8 @@ If execution policy blocks the script, retain the exact error for troubleshootin
 
 ## Day 5: roster troubleshooting
 
+For Day 6 organization, see the [evidence index](../evidence/week-01/README.md), [ticket ledger](../tickets/README.md), and [architecture](../architecture/week-01-identity-model.md).
+
 Practice file: `fixtures/hr-roster-practice.csv`. The original `fixtures/hr-roster.csv` is the clean reference for this exercise. The practice file originally contained 250 rows with one duplicate employee-ID group and one missing department. Both defects have now been repaired and verified after reloading. The earlier broken file remains in Git history.
 
 ```powershell
@@ -267,6 +269,24 @@ $practiceEmployees = @(
 `Export-Csv` writes the objects to disk, replacing the specified practice CSV. `-Encoding utf8` specifies the text encoding. Rerun the validation block after reloading to check the persisted data; the learner confirmed 250, 0, 0 again.
 
 The earlier `-NoTypeInformation` argument produced an obsolete-parameter warning in the learner's PowerShell version. Type information is omitted by default there, so the argument is unnecessary. The warning was not an export failure.
+
+### Day 6: compare records and inspect changes
+
+```powershell
+$baseline = @(Import-Csv '.\fixtures\hr-roster.csv')
+$practice = @(Import-Csv '.\fixtures\hr-roster-practice.csv')
+$fields = @('employeeId','firstName','lastName','department','jobTitle','managerId','startDate','employmentStatus')
+Compare-Object -ReferenceObject $baseline -DifferenceObject $practice -Property $fields
+```
+
+`Compare-Object` compares records using the listed properties. With these repaired fixtures, no output means no differences were found. This comparison ignores row ordering. The evidence index also checks counts and unique IDs separately.
+
+```powershell
+git status --short
+git diff -- fixtures/hr-roster-practice.csv
+```
+
+These are Git commands run from PowerShell. `status` lists working-tree/staged changes; `diff` shows unstaged edits relative to the index for the named file. Neither changes a file. A clean, committed practice file produces no diff output. Earlier revisions and repair evidence remain in Git history.
 
 ## Day 4: local access model
 

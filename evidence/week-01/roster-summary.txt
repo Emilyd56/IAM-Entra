@@ -1,0 +1,20 @@
+Week 1 local verification
+Captured UTC: 2026-12-19T18:28:49Z
+Verified source commit: eca278d53d4da293dd402f5ab139a4bccd4405b4
+Captured by: assistant during guided Day 6 organization
+Runner PowerShell: 7.6.9
+Scope: synthetic local files only; no Entra or application requests.
+
+Command: .\scripts\Get-RosterSummary.ps1
+Total employees: 250
+
+Name              Count
+----              -----
+Customer Success     40
+Engineering          70
+Finance              20
+HR & Legal           15
+Leadership           15
+Product              20
+Sales & Marketing    50
+Security & IT        20

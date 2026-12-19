@@ -1,0 +1,38 @@
+Week 1 local verification
+Captured UTC: 2026-12-19T18:28:49Z
+Verified source commit: eca278d53d4da293dd402f5ab139a4bccd4405b4
+Captured by: assistant during guided Day 6 organization
+Runner PowerShell: 7.6.9
+Scope: synthetic local files only; no Entra or application requests.
+
+Command: .\scripts\Test-ExpenseAccess.ps1
+
+TestId   Expected Actual Passed
+------   -------- ------ ------
+TEST-001 Deny     Deny     True
+TEST-002 Deny     Deny     True
+TEST-003 Allow    Allow    True
+TEST-004 Deny     Deny     True
+TEST-005 Allow    Allow    True
+TEST-006 Deny     Deny     True
+TEST-007 Deny     Deny     True
+TEST-008 Deny     Deny     True
+TEST-009 Deny     Deny     True
+TEST-010 Allow    Allow    True
+TEST-011 Allow    Allow    True
+TEST-012 Deny     Deny     True
+TEST-013 Deny     Deny     True
+TEST-014 Deny     Deny     True
+TEST-015 Deny     Deny     True
+TEST-016 Deny     Deny     True
+TEST-017 Allow    Allow    True
+TEST-018 Deny     Deny     True
+TEST-019 Deny     Deny     True
+TEST-020 Deny     Deny     True
+TEST-021 Deny     Deny     True
+TEST-022 Deny     Deny     True
+TEST-023 Allow    Allow    True
+TEST-024 Allow    Allow    True
+TEST-025 Deny     Deny     True
+
+25/25 tests passed.

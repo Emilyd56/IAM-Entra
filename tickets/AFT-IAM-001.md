@@ -1,0 +1,57 @@
+# AFT-IAM-001: workforce identity model and local baseline
+
+| Field | Value |
+|---|---|
+| Requester | HR and Security, simulated stakeholders |
+| Owner | Learner acting as IAM engineer |
+| Intended reviewers | HR for employment facts; Security and application/Finance owners for modeled access rules |
+| Approval record | No external approval obtained; requirements are exercise assumptions |
+| Scope | Synthetic CSV records, local PowerShell scripts, and documentation |
+| Status | In progress: learner review and Day 6 handover pending |
+
+## Business requirement
+
+Establish a shared identity model before tenant configuration. Represent 250 employees with stable identifiers, current departments, and manager relationships. Model who may view, submit, or approve expenses, including team scope and no self-approval.
+
+## Expected outcomes
+
+- 250 unique employee IDs and the eight planned department totals.
+- Explicit roles and resource facts used to evaluate access.
+- Allowed and denied cases tested independently of their expected answers.
+- Seeded data defects corrected only in the practice roster and verified after persistence.
+- Evidence and architecture distinguish current local implementation from future Entra/application work.
+
+## Work and findings
+
+| Activity | Observed result |
+|---|---|
+| Roster creation and summary | 250 records and correct department totals |
+| Local authorization fixture | 25 expected decisions match the implementation |
+| Eligibility experiment | Learner reported two expected failures, followed by all cases passing after restoration |
+| Duplicate-ID investigation | Finley Adams incorrectly shared ENG-109 with Emerson Adams; authoritative fixture identified Finley as ENG-110 |
+| Missing-department investigation | Cameron Carter, PRD-110, had a blank department; authoritative fixture confirmed Product |
+| Saved repair verification | Learner reported 250/0/0 after reload; assistant subsequently verified full baseline equality |
+
+The data defects were deliberately seeded in a local practice file. No upstream HR synchronization failure has been inferred or investigated.
+
+## Evidence and architecture
+
+- [Evidence index and reproducible checks](../evidence/week-01/README.md)
+- [Current implementation and target architecture](../architecture/week-01-identity-model.md)
+- [Learning journal](../notes/week-01-learning-journal.md)
+
+## Recovery and rollback
+
+Before an exercise edit, preserve the current file in Git or a separate local copy. Use `git diff -- <file>` to inspect changes. For this practice-only repair, Git history preserves both the seeded and repaired states; reconstruct an earlier state in a separate practice file if needed, leaving the clean baseline intact. Do not reset the repository or overwrite unrelated work to undo one exercise.
+
+The access function does not change expense state, so there are no resource-side actions to roll back. No tenant settings were modified.
+
+## Remaining work and closure
+
+- [x] Organize the local artifacts and capture fresh verification output.
+- [x] Document current and planned architecture separately.
+- [ ] Learner reviews the evidence and explains the identity/access flow.
+- [ ] Learner presents a short business handover including limits and next steps.
+- [ ] Record reviewer outcome, completion status, and proficiency after the handover.
+
+Prepared documents alone do not complete the learner's handover. No independent engineering proficiency is claimed by this ticket.

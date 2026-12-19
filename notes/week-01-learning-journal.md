@@ -63,3 +63,9 @@ These were deliberately introduced data defects, not a diagnosed failure of a li
 The learner selected each affected object, confirmed a single match, edited it in memory, and exported only the practice CSV. After reimporting the saved file, the learner confirmed 250 records, zero duplicated-ID groups, and zero missing departments. A subsequent repository check confirmed all practice records match the clean reference, including department totals. Git records the two corrected fields and preserves the earlier broken version.
 
 During export, the learner's PowerShell reported that `-NoTypeInformation` is obsolete because type information is omitted by default. This warning did not mean export failed. The reference now uses `Export-Csv -Encoding utf8` for the current terminal.
+
+## Day 6: organization and handover in progress
+
+Prepared an [evidence index](../evidence/week-01/README.md), [ticket ledger](../tickets/README.md), and [architecture document](../architecture/week-01-identity-model.md). The assistant captured a fresh run of the summary, 25 access tests, and roster comparison with time and source-commit metadata. These captures are distinct from the learner-reported earlier exercises.
+
+The architecture explicitly separates the implemented local model from planned Entra and application integrations. AFT-IAM-001 remains open and the Day 6 checkbox remains unchecked until learner review and handover are completed.
