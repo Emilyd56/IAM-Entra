@@ -1,0 +1,5 @@
+actorId,role,team,approvalTeam
+FIN-101,Employee,Finance,
+FIN-102,FinanceApprover,Finance,Finance
+ENG-101,Employee,Engineering,
+HELP-101,Helpdesk,Security & IT,

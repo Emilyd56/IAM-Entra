@@ -1,0 +1,29 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets/
+private/
+local/
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+
+# Infrastructure state and local tooling
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.vscode/
+.idea/
+
+# Unreviewed tenant exports and diagnostic files
+raw-exports/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

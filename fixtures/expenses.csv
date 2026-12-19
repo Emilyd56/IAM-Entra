@@ -1,0 +1,8 @@
+expenseId,ownerId,status,approvalEligible
+EXP-001,FIN-101,Submitted,true
+EXP-002,FIN-102,Submitted,true
+EXP-003,ENG-101,Draft,true
+EXP-004,ENG-101,Submitted,true
+EXP-005,FIN-101,Draft,true
+EXP-006,FIN-101,Submitted,false
+EXP-007,FIN-101,Approved,true

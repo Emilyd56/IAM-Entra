@@ -1,0 +1,26 @@
+testId,actorId,action,expenseId,expectedDecision,reason
+TEST-001,FIN-101,ApproveExpense,EXP-002,Deny,Employee has no approver permission
+TEST-002,FIN-102,ApproveExpense,EXP-002,Deny,Self-approval is prohibited
+TEST-003,ENG-101,SubmitExpense,EXP-003,Allow,Employee may submit their own draft
+TEST-004,HELP-101,ViewExpense,EXP-001,Deny,Helpdesk support role grants no expense data access
+TEST-005,FIN-102,ApproveExpense,EXP-001,Allow,Authorized approver approving another team member's eligible submitted expense
+TEST-006,FIN-102,ApproveExpense,EXP-004,Deny,Expense owner is outside assigned approval team
+TEST-007,FIN-102,ApproveExpense,EXP-005,Deny,Draft is not submitted
+TEST-008,FIN-102,ApproveExpense,EXP-006,Deny,Submitted expense is ineligible for approval
+TEST-009,FIN-102,ApproveExpense,EXP-007,Deny,Expense is already approved
+TEST-010,FIN-101,ViewExpense,EXP-001,Allow,Employee may view their own submitted expense
+TEST-011,FIN-102,ViewExpense,EXP-001,Allow,Approver may view an eligible submitted team expense
+TEST-012,ENG-101,ViewExpense,EXP-001,Deny,Engineering employee may not view Finance expenses
+TEST-013,FIN-101,ViewExpense,EXP-002,Deny,Ordinary employee may not view another employee's expense
+TEST-014,FIN-102,ViewExpense,EXP-004,Deny,Approver may not view expenses outside assigned team
+TEST-015,FIN-102,ViewExpense,EXP-005,Deny,Another employee's draft is not available to the approver
+TEST-016,FIN-102,ViewExpense,EXP-006,Deny,Ineligible expense is outside the modeled approver viewing rule
+TEST-017,FIN-101,ViewExpense,EXP-006,Allow,Owner may view their own ineligible expense
+TEST-018,FIN-101,SubmitExpense,EXP-001,Deny,Submitted expense may not be submitted again
+TEST-019,FIN-102,SubmitExpense,EXP-005,Deny,Approver may not submit another employee's draft
+TEST-020,UNKNOWN-101,ViewExpense,EXP-001,Deny,Unknown actor is denied
+TEST-021,FIN-101,ViewExpense,EXP-999,Deny,Unknown expense is denied
+TEST-022,FIN-102,DeleteExpense,EXP-001,Deny,Unrecognized action is denied
+TEST-023,ENG-101,ViewExpense,EXP-003,Allow,Engineering employee may view their own draft
+TEST-024,FIN-101,ViewExpense,EXP-007,Allow,Owner may view their own approved expense
+TEST-025,FIN-102,ViewExpense,EXP-007,Deny,Already approved expense is outside modeled approver viewing rule
