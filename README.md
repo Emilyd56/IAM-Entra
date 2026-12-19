@@ -499,4 +499,3 @@ Helpdesk-only authority grants no expense-data access. Unknown requests default 
 Only fictional fixtures, reviewed scripts, learning notes, and sanitized evidence belong here. Credentials, tokens, private keys, raw tenant exports, and Terraform state must remain outside the public repository. The ignore file is a precaution, not a substitute for reviewing each commit.
 
 Next: complete the Day 5 roster investigation, record the root cause and repair, and retest the data before moving on to Week 1 integration.
-
