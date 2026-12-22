@@ -4,6 +4,7 @@ Provenance: sanitized learner reports from the guided portal session. The assist
 
 | Observation | Reported result | Limit |
 |---|---|---|
+| Tenant license | Microsoft Entra ID Free, reported by learner | Does not establish the Azure subscription offer |
 | Directory overview | Default Directory and initial onmicrosoft.com domain visible | Does not establish subscription offer or license |
 | Signup identity | Member and Global Administrator | Reported assigned role; not a full effective-access assessment |
 | AFT Lab Learner | Created; assigned directory roles empty | No role assignment is not the same as no permissions |
@@ -17,7 +18,7 @@ Provenance: sanitized learner reports from the guided portal session. The assist
 
 ## Follow-up
 
-Inspect the tenant license and subscription offer privately. Record only plan names and relevant limits publicly. Establish and test independent emergency access when suitable authentication is available. Keep the absence of authentication-detail rows recorded unless a later inspection supplies evidence.
+Tenant license has been reported as Free. Inspect the Azure subscription offer privately. Record only plan names and relevant limits publicly. Establish and test independent emergency access when suitable authentication is available. Keep the absence of authentication-detail rows recorded unless a later inspection supplies evidence.
 
 ## References consulted
 

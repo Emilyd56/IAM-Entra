@@ -25,7 +25,8 @@ These are live learner-reported observations. See [evidence and limits](../evide
 
 ## Outstanding
 
-- [ ] Confirm actual Entra license and Azure subscription offer.
+- [x] Learner confirmed Microsoft Entra ID Free.
+- [ ] Confirm actual Azure subscription offer.
 - [ ] Verify authentication-method details where logs provide them.
 - [ ] Establish independent emergency credentials and required emergency accounts.
 - [ ] Test emergency sign-in and relevant administrative recovery operations.

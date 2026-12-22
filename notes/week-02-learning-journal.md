@@ -8,7 +8,7 @@ The learner requested fewer checks during instruction. Future lessons use connec
 
 ## Day 9: tenant bootstrap partially implemented
 
-The learner created a personal Microsoft account, completed Azure signup, and accessed the new directory. The exact Azure subscription offer and Entra license have not yet been independently checked. The following live actions are learner-reported rather than assistant-observed portal activity:
+The learner created a personal Microsoft account, completed Azure signup, and accessed the new directory. The learner confirmed Microsoft Entra ID Free in the portal. The exact Azure subscription offer remains unverified. The following live actions are learner-reported rather than assistant-observed portal activity:
 
 - Directory display name: Default Directory; initial onmicrosoft.com domain visible.
 - Original signup identity: Member with Global Administrator assigned.
