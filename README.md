@@ -34,13 +34,15 @@ Evidence: [learning journal](notes/week-01-learning-journal.md), [command refere
 <details>
 <summary>Week 2 · Entra tenant, directory and identity objects</summary>
 
-- [ ] **Day 8:** Tenant and object concepts
+- [x] **Day 8:** Tenant and object concepts
 - [ ] **Day 9:** Set up isolated tenant and emergency access
 - [ ] **Day 10:** Read directory metadata with Graph
 - [ ] **Day 11:** Test scoped directory access and recovery
 - [ ] **Day 12:** Correct a user attribute mismatch
 - [ ] **Day 13:** Document tenant baseline and licensing
 - [ ] **Day 14:** Optional: review identity object concepts
+
+Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup observations](evidence/week-02/README.md), and [AFT-IAM-002](tickets/AFT-IAM-002.md). Tenant bootstrap is partially implemented; independent emergency recovery remains unresolved. Day 9 remains unchecked.
 
 </details>
 

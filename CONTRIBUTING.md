@@ -2,7 +2,7 @@
 
 This repository is an ongoing guided IAM learning portfolio.
 
-For early-week teaching, introduce the relevant files before asking questions, provide a short file-purpose guide, and use one multiple-choice question at a time. Keep references available; assess understanding rather than filename memorization. Record guided completion honestly and reserve independent proficiency claims for independent demonstrations.
+For early-week teaching, explain lessons in connected sections and introduce relevant files with a short purpose guide. Reserve a small number of multiple-choice questions for the end of a lesson, one at a time. During hands-on setup, ask only for observations needed to guide the next step. Keep references available; assess understanding rather than filename memorization. Record guided completion honestly and reserve independent proficiency claims for independent demonstrations.
 
 - Keep the README as a condensed syllabus with daily checkboxes. Check a day only after its learning activity is completed; record pending work and live/simulated distinctions.
 - Add new commands and explanations to `notes/powershell-reference.md` and learning evidence to the relevant journal.
