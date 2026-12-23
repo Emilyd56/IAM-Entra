@@ -18,6 +18,8 @@ Provenance: sanitized learner reports from the guided portal session. The assist
 
 ## Follow-up
 
+Graph exercise observations are recorded in the [Graph reference](../../notes/graph-reference.md). The learner reported 200 OK for sample profile reads, a live aft-learner profile read with matching user Object ID, and basic organization metadata with matching tenant ID and directory name. Raw responses were not retained. User.Read was inspected after consent; this was not a full grant inventory.
+
 Tenant license has been reported as Free. Inspect the Azure subscription offer privately. Record only plan names and relevant limits publicly. Establish and test independent emergency access when suitable authentication is available. Keep the absence of authentication-detail rows recorded unless a later inspection supplies evidence.
 
 ## References consulted

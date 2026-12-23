@@ -20,6 +20,7 @@ Establish the lab identity control plane with separated ordinary and administrat
 - [x] Learner enabled personal-account two-step verification and successfully tested fresh administrator sign-in.
 - [x] Learner confirmed Security defaults enabled.
 - [x] Learner inspected successful sign-in and Add user audit events.
+- [x] Learner ran sample and live Graph reads, matching the lab user and tenant IDs with the portal; post-lesson review pending.
 
 These are live learner-reported observations. See [evidence and limits](../evidence/week-02/README.md).
 

@@ -475,6 +475,7 @@ Both scripts read local files. An `Allow` decision does not actually submit or a
 ## Explore the work
 
 - [PowerShell reference](notes/powershell-reference.md): commands, explanations, and troubleshooting notes.
+- [Microsoft Graph reference](notes/graph-reference.md): sample and live read requests, permission scope, and observed results.
 - [Week 1 learning journal](notes/week-01-learning-journal.md): concepts, exercises, evidence, and open work.
 - [Week 1 evidence index](evidence/week-01/README.md): captured results, provenance, and reproducible checks.
 - [Ticket ledger](tickets/README.md): requirements, findings, verification, and closure status.

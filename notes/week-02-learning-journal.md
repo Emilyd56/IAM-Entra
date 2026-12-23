@@ -34,3 +34,11 @@ Only one phone is available; no independent security key or second authenticatio
 Preserve Security defaults and existing administrator access. Defer restrictive access-policy changes while independent recovery is unresolved. Day 9 and AFT-IAM-002 remain open. Further read-only learning can continue with this limitation explicitly recorded.
 
 See the [evidence index](../evidence/week-02/README.md) for provenance and the [ticket](../tickets/AFT-IAM-002.md) for outstanding work.
+
+## Day 10: Graph reads verified; lesson review pending
+
+The learner ran GET /me in Graph Explorer sample mode and received 200 OK, then used $select to request id, displayName, and userPrincipalName successfully. After signing in as aft-learner, the same selected-profile request returned 200 OK and the learner confirmed its id matched the portal user Object ID.
+
+The learner then requested the organization's id, displayName, and verifiedDomains. The response was 200 OK; the tenant ID and directory name matched the portal. A separate domain comparison was not reported. The [Graph reference](graph-reference.md) preserves requests and explanations without raw tenant data.
+
+Consent was initially accepted without review. Subsequent permission inspection showed the User.Read description; the full grant inventory remains unverified. The guided exercise did not deliberately add broader scopes. These observations demonstrate specific live reads by the ordinary lab user, not write access or administrator privilege. A short post-lesson review remains pending, so Day 10 stays unchecked for now.
