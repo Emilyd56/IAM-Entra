@@ -54,7 +54,7 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 Zero Trust assessment: Group purpose/owner/member matrix and first control assessment. [Reading and daily plan](SYLLABUS.md#week-3--users-groups-and-organizational-structure).
 
 - [ ] **Day 15:** Zero Trust access decisions, users, groups and ownership
-- [ ] **Day 16:** Build department and app-access groups
+- [x] **Day 16:** Build department and app-access groups (guided; learner-reported, see Week 3 journal)
 - [ ] **Day 17:** Report membership with PowerShell and Graph
 - [ ] **Day 18:** Assess membership authority and permitted/denied group changes
 - [ ] **Day 19:** Correct a wrong group assignment
