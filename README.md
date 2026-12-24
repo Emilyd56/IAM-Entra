@@ -1,18 +1,20 @@
 # IAM-Entra : Learning in Public
 
-A 32-week Microsoft Entra ID and IAM engineering apprenticeship, built around **Asterlock Financial Technologies**, a fictional 250-employee fintech.
+A 32-week Zero Trust IAM engineering and assessment apprenticeship using Microsoft Entra ID, built around **Asterlock Financial Technologies**, a fictional 250-employee fintech.
 
-**Objective:** learn to design, operate, troubleshoot, automate, and audit an identity environment, building a portfolio alongside SC-300 preparation.
+**Objective:** learn to justify, implement, investigate and assess identity access controls using Zero Trust principles, building an evidence-based portfolio alongside SC-300, CCZT and planned Okta certification preparation.
 
 **Pace:** approximately 12–15 hours per week. Progress is competency-based: repeat exercises when needed. This is one evolving company simulation, not a reset each week.
 
 The curriculum progresses from synthetic local data and PowerShell models to tenant administration, application integration, governance, automation, and identity security. Exercises are guided and developed with AI assistance. Linked evidence distinguishes local simulations from live implementations; completed checkboxes reflect learning activities, not production experience.
 
+**Full curriculum:** [Zero Trust IAM syllabus](SYLLABUS.md). Weeks 1 and 2 retain their original work and completion status. From Week 3, each week includes selected NIST readings, a security question and an assessment deliverable. Lessons come before labs; concept-only sessions use worked examples when no practical change is needed.
+
 ## Condensed syllabus and daily progress
 
 Checked = completed learning activity. Unchecked = pending or in progress. Sunday reviews are optional. Days follow the original syllabus numbering. Live implementations, simulations, and untested features will be labeled in linked evidence.
 
-Each week follows **learn → build → automate → test → troubleshoot → integrate**, with an optional review day.
+Each week follows **learn → build → automate → test → troubleshoot → assess and integrate**, with an optional review day. Practical sessions begin with an explanatory lesson and then a complete lab walkthrough. See the [assessment template](curriculum/assessment-template.md) and [assessment register](curriculum/assessment-register.md).
 
 ### Phase I : Workforce identity foundations (Weeks 1–8)
 
@@ -49,18 +51,22 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 3 · Users, groups and organizational structure</summary>
 
-- [ ] **Day 15:** Users, groups and ownership
+Zero Trust assessment: Group purpose/owner/member matrix and first control assessment. [Reading and daily plan](SYLLABUS.md#week-3--users-groups-and-organizational-structure).
+
+- [ ] **Day 15:** Zero Trust access decisions, users, groups and ownership
 - [ ] **Day 16:** Build department and app-access groups
 - [ ] **Day 17:** Report membership with PowerShell and Graph
-- [ ] **Day 18:** Test membership and delegated changes
+- [ ] **Day 18:** Assess membership authority and permitted/denied group changes
 - [ ] **Day 19:** Correct a wrong group assignment
-- [ ] **Day 20:** Publish group and owner matrix
+- [ ] **Day 20:** Publish group/owner matrix and first control assessment
 - [ ] **Day 21:** Optional: explain membership sources
 
 </details>
 
 <details>
 <summary>Week 4 · PowerShell and Microsoft Graph foundations</summary>
+
+Zero Trust assessment: Read-permission inventory and reproducible collection report. [Reading and daily plan](SYLLABUS.md#week-4--powershell-and-microsoft-graph-foundations).
 
 - [ ] **Day 22:** REST, JSON and Graph permissions
 - [ ] **Day 23:** Connect with scoped read permissions
@@ -75,6 +81,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 5 · RBAC, administrative units and effective authorization</summary>
 
+Zero Trust assessment: Scoped administration finding with before/after operation tests. [Reading and daily plan](SYLLABUS.md#week-5--rbac-administrative-units-and-effective-authorization).
+
 - [ ] **Day 29:** Roles, scopes and effective access
 - [ ] **Day 30:** Configure scoped administrative delegation
 - [ ] **Day 31:** Inventory roles and direct grants
@@ -87,6 +95,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 6 · Authentication, MFA and passwordless access</summary>
+
+Zero Trust assessment: Authentication assurance and recovery assessment. [Reading and daily plan](SYLLABUS.md#week-6--authentication-mfa-and-passwordless-access).
 
 - [ ] **Day 36:** Authentication methods and recovery
 - [ ] **Day 37:** Enroll a test employee and plan recovery
@@ -101,6 +111,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 7 · Conditional Access</summary>
 
+Zero Trust assessment: Conditional Access decision matrix and exclusion register. [Reading and daily plan](SYLLABUS.md#week-7--conditional-access).
+
 - [ ] **Day 43:** Conditional Access decisions
 - [ ] **Day 44:** Pilot scoped policies with report-only
 - [ ] **Day 45:** Inventory policy targets and exclusions
@@ -113,6 +125,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 8 · Device identities, session security and Intune</summary>
+
+Zero Trust assessment: Device/session assessment with observed timing and limitations. [Reading and daily plan](SYLLABUS.md#week-8--device-identities-session-security-and-intune).
 
 - [ ] **Day 50:** Device identity and session concepts
 - [ ] **Day 51:** Model or enroll dedicated test devices
@@ -129,6 +143,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 9 · SAML and enterprise SSO</summary>
 
+Zero Trust assessment: Federation trust inventory and SSO versus authorization findings. [Reading and daily plan](SYLLABUS.md#week-9--saml-and-enterprise-sso).
+
 - [ ] **Day 57:** SAML flow and trust
 - [ ] **Day 58:** Integrate ExpenseHub SAML test app
 - [ ] **Day 59:** Inventory app identifiers and certificates
@@ -141,6 +157,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 10 · OAuth 2.0</summary>
+
+Zero Trust assessment: OAuth grant assessment and scoped resource-access tests. [Reading and daily plan](SYLLABUS.md#week-10--oauth-20).
 
 - [ ] **Day 64:** OAuth roles and grant flows
 - [ ] **Day 65:** Register scoped test client and API
@@ -155,6 +173,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 11 · OpenID Connect and API authorization</summary>
 
+Zero Trust assessment: ExpenseHub protected-action allow/deny matrix. [Reading and daily plan](SYLLABUS.md#week-11--openid-connect-and-api-authorization).
+
 - [ ] **Day 71:** OIDC and API authorization
 - [ ] **Day 72:** Build portal and protected test API
 - [ ] **Day 73:** Create persona request harness
@@ -167,6 +187,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 12 · App registrations, service principals and consent</summary>
+
+Zero Trust assessment: Application grant and ownership assessment. [Reading and daily plan](SYLLABUS.md#week-12--app-registrations-service-principals-and-consent).
 
 - [ ] **Day 78:** App objects and service principals
 - [ ] **Day 79:** Review a scoped reporting integration
@@ -181,6 +203,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 13 · SCIM and application provisioning</summary>
 
+Zero Trust assessment: Provisioning lifecycle assessment with downstream verification. [Reading and daily plan](SYLLABUS.md#week-13--scim-and-application-provisioning).
+
 - [ ] **Day 85:** SCIM and lifecycle provisioning
 - [ ] **Day 86:** Configure a test integration or mock
 - [ ] **Day 87:** Validate mapping and reconcile state
@@ -194,6 +218,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 14 · On-premises Active Directory</summary>
 
+Zero Trust assessment: AD delegation and policy-scope assessment. [Reading and daily plan](SYLLABUS.md#week-14--on-premises-active-directory).
+
 - [ ] **Day 92:** AD DS, DNS and Group Policy
 - [ ] **Day 93:** Build isolated directory lab or fixture
 - [ ] **Day 94:** Inventory AD identities and groups
@@ -206,6 +232,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 15 · Entra Connect, Cloud Sync and hybrid identity</summary>
+
+Zero Trust assessment: Source-authority matrix and hybrid lifecycle assessment. [Reading and daily plan](SYLLABUS.md#week-15--entra-connect-cloud-sync-and-hybrid-identity).
 
 - [ ] **Day 99:** Synchronization and source authority
 - [ ] **Day 100:** Pilot scoped hybrid sync or simulation
@@ -222,6 +250,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 16 · Joiner, mover and leaver lifecycle</summary>
 
+Zero Trust assessment: Joiner/mover/leaver control assessment. [Reading and daily plan](SYLLABUS.md#week-16--joiner-mover-and-leaver-lifecycle).
+
 - [ ] **Day 106:** Joiner, mover and leaver transitions
 - [ ] **Day 107:** Model hires, transfer and termination
 - [ ] **Day 108:** Automate validated lifecycle operations
@@ -234,6 +264,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 17 · Entitlement management</summary>
+
+Zero Trust assessment: Entitlement approval/expiry assessment. [Reading and daily plan](SYLLABUS.md#week-17--entitlement-management).
 
 - [ ] **Day 113:** Catalogs and access packages
 - [ ] **Day 114:** Build time-limited project access
@@ -248,6 +280,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 18 · Access reviews and external identities</summary>
 
+Zero Trust assessment: Guest access review and sponsor assessment. [Reading and daily plan](SYLLABUS.md#week-18--access-reviews-and-external-identities).
+
 - [ ] **Day 120:** External identity and reviews
 - [ ] **Day 121:** Scope test guest and review workflow
 - [ ] **Day 122:** Report sponsors, activity and expiry
@@ -261,6 +295,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 19 · Privileged Identity Management</summary>
 
+Zero Trust assessment: Privileged-access assessment and standing-access register. [Reading and daily plan](SYLLABUS.md#week-19--privileged-identity-management).
+
 - [ ] **Day 127:** Eligible and active privilege
 - [ ] **Day 128:** Pilot scoped PIM activation
 - [ ] **Day 129:** Inventory privileged assignments
@@ -273,6 +309,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 20 · Enterprise identity architecture and practitioner assessment</summary>
+
+Zero Trust assessment: Workforce Zero Trust IAM assessment and practitioner checkpoint. [Reading and daily plan](SYLLABUS.md#week-20--enterprise-identity-architecture-and-practitioner-assessment).
 
 - [ ] **Day 134:** Review implemented architecture
 - [ ] **Day 135:** Demonstrate independent directory operations
@@ -289,6 +327,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 21 · Identity logging and monitoring</summary>
 
+Zero Trust assessment: Logging coverage assessment and event provenance map. [Reading and daily plan](SYLLABUS.md#week-21--identity-logging-and-monitoring).
+
 - [ ] **Day 141:** Identity log types and coverage
 - [ ] **Day 142:** Configure budgeted collection or fixtures
 - [ ] **Day 143:** Create identity activity report
@@ -301,6 +341,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 22 · KQL and identity threat detection</summary>
+
+Zero Trust assessment: Identity investigation with tested detection logic. [Reading and daily plan](SYLLABUS.md#week-22--kql-and-identity-threat-detection).
 
 - [ ] **Day 148:** KQL and detection concepts
 - [ ] **Day 149:** Build baseline detection queries
@@ -315,6 +357,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 23 · Non-human identities and application credentials</summary>
 
+Zero Trust assessment: Non-human identity inventory and risk assessment. [Reading and daily plan](SYLLABUS.md#week-23--non-human-identities-and-application-credentials).
+
 - [ ] **Day 155:** Non-human identities and credentials
 - [ ] **Day 156:** Inspect scoped app-only reporting job
 - [ ] **Day 157:** Inventory ownership and credential expiry
@@ -327,6 +371,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 24 · Managed identities, Azure RBAC and Key Vault</summary>
+
+Zero Trust assessment: Managed-identity resource-access assessment. [Reading and daily plan](SYLLABUS.md#week-24--managed-identities-azure-rbac-and-key-vault).
 
 - [ ] **Day 162:** Managed identity and Azure role planes
 - [ ] **Day 163:** Create scoped disposable resource or fixture
@@ -341,6 +387,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 25 · Workload identity federation and CI/CD</summary>
 
+Zero Trust assessment: CI/CD federation assessment and context test matrix. [Reading and daily plan](SYLLABUS.md#week-25--workload-identity-federation-and-cicd).
+
 - [ ] **Day 169:** Federated issuer, subject and audience
 - [ ] **Day 170:** Configure restricted GitHub trust
 - [ ] **Day 171:** Report federation and deployment scope
@@ -354,6 +402,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 26 · Advanced PowerShell and Graph automation</summary>
 
+Zero Trust assessment: Automation control assessment and regression suite. [Reading and daily plan](SYLLABUS.md#week-26--advanced-powershell-and-graph-automation).
+
 - [ ] **Day 176:** Graph paging, delta and retries
 - [ ] **Day 177:** Refactor reusable inventory modules
 - [ ] **Day 178:** Add dry run, retry and checkpoint logic
@@ -366,6 +416,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 27 · Terraform and IAM as code</summary>
+
+Zero Trust assessment: Configuration drift and continuous-assessment portfolio. [Reading and daily plan](SYLLABUS.md#week-27--terraform-and-iam-as-code).
 
 - [ ] **Day 183:** Terraform state and desired configuration
 - [ ] **Day 184:** Define a supported IAM subset
@@ -382,6 +434,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 28 · Microsoft Entra Agent ID</summary>
 
+Zero Trust assessment: Agent identity ownership and lifecycle assessment. [Reading and daily plan](SYLLABUS.md#week-28--microsoft-entra-agent-id).
+
 - [ ] **Day 190:** Agent identity types and availability
 - [ ] **Day 191:** Model agent registry and scoped identities
 - [ ] **Day 192:** Validate sponsors, tools and grants
@@ -394,6 +448,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 29 · Agent delegation, tool authorization and governance</summary>
+
+Zero Trust assessment: Agent tool authorization and human-approval matrix. [Reading and daily plan](SYLLABUS.md#week-29--agent-delegation-tool-authorization-and-governance).
 
 - [ ] **Day 197:** Delegation and tool authorization
 - [ ] **Day 198:** Define read and draft vs approval boundaries
@@ -410,6 +466,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 30 · Identity security assessment and effective permission graphs</summary>
 
+Zero Trust assessment: Risk-ranked identity assessment with validated findings. [Reading and daily plan](SYLLABUS.md#week-30--identity-security-assessment-and-effective-permission-graphs).
+
 - [ ] **Day 204:** Effective permission relationships
 - [ ] **Day 205:** Collect lab metadata and baseline checks
 - [ ] **Day 206:** Report ownership, grants and scope
@@ -423,6 +481,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 <details>
 <summary>Week 31 · Identity incident response</summary>
 
+Zero Trust assessment: Identity incident report and containment/recovery tests. [Reading and daily plan](SYLLABUS.md#week-31--identity-incident-response).
+
 - [ ] **Day 211:** Identity incident response concepts
 - [ ] **Day 212:** Prepare harmless tabletop incident
 - [ ] **Day 213:** Correlate grants and activity timeline
@@ -435,6 +495,8 @@ Evidence: [Week 2 learning journal](notes/week-02-learning-journal.md), [setup o
 
 <details>
 <summary>Week 32 · Enterprise IAM audit and engineering handover</summary>
+
+Zero Trust assessment: Final Zero Trust IAM assessment, remediation portfolio and handover. [Reading and daily plan](SYLLABUS.md#week-32--enterprise-iam-audit-and-engineering-handover).
 
 - [ ] **Day 218:** Audit scope and evidence quality
 - [ ] **Day 219:** Retest workforce and application controls
