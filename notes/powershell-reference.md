@@ -425,3 +425,105 @@ $PSVersionTable.PSVersion
 ```
 
 The first command verifies the active terminal version. The second runs the roster summary from the project folder. The user shared output confirming version 7.7.1, 250 employees, and the correct department totals. Missing local help was observed in the earlier Windows PowerShell 5 session; help availability in PowerShell 7 has not yet been checked.
+
+## Day 17: expected-membership report
+
+Completed with guidance, as reported by the learner. This local report validates synthetic expected members against fixtures/hr-roster.csv; live Graph reads were verified separately.
+
+- `[pscustomobject]@{ Group = 'AFT-DEPT-Finance'; EmployeeId = 'FIN-101' }` creates a record with named properties.
+- `foreach ($membership in $expectedMembers) { ... }` repeats a lookup for each expected membership.
+- `$roster | Where-Object { $_.employeeId -eq $membership.EmployeeId }` selects matching roster records. `$_` is the current pipeline record; `-eq` compares values.
+- Wrap matches in `@(...)` and check `.Count -eq 1` to detect both absent and duplicated employee IDs.
+- `$report | Where-Object { $_.ValidRosterIdentity -eq $false }` displays invalid matches. The reported result was no output.
+- `$report | Where-Object { $_.Group -eq 'AFT-APP-Expense-Submitters' }` selects the two expected submitter rows.
+
+Export and re-import:
+
+```powershell
+$reportPath = Join-Path $env:TEMP 'aft-day17-expected-membership.csv'
+$report | Export-Csv -LiteralPath $reportPath -NoTypeInformation
+$reloadedReport = @(Import-Csv -LiteralPath $reportPath)
+$reloadedReport | Format-Table -AutoSize
+$reloadedReport.Count
+```
+
+The learner confirmed four valid membership rows, two Submitters rows, and four rows after re-import. Export objects rather than Format-Table output. CSV re-import returns text properties, so Boolean values become strings. The temporary CSV is a local exercise output, not a retained live directory export.
+
+### Complete Day 17 report construction
+
+Run from the repository root in PowerShell. Import-Csv reads the synthetic roster without changing it. The four objects below represent expected relationships, not data downloaded from Entra. Two employees each belong to a department group and the shared application group.
+
+```powershell
+$roster = @(Import-Csv -LiteralPath '.\fixtures\hr-roster.csv')
+
+$expectedMembers = @(
+    [pscustomobject]@{
+        Group = 'AFT-DEPT-Finance'
+        EmployeeId = 'FIN-101'
+    }
+    [pscustomobject]@{
+        Group = 'AFT-DEPT-Engineering'
+        EmployeeId = 'ENG-101'
+    }
+    [pscustomobject]@{
+        Group = 'AFT-APP-Expense-Submitters'
+        EmployeeId = 'FIN-101'
+    }
+    [pscustomobject]@{
+        Group = 'AFT-APP-Expense-Submitters'
+        EmployeeId = 'ENG-101'
+    }
+)
+```
+
+For each expected relationship, filter the roster by employee ID and collect all matches. Produce one report record containing the group, employee ID, number of matches, department and a Boolean validity result. Joining departments with a semicolon keeps duplicate matches visible rather than silently selecting the first one.
+
+```powershell
+$report = foreach ($membership in $expectedMembers) {
+    $matches = @(
+        $roster | Where-Object {
+            $_.employeeId -eq $membership.EmployeeId
+        }
+    )
+
+    [pscustomobject]@{
+        Group = $membership.Group
+        EmployeeId = $membership.EmployeeId
+        RosterMatches = $matches.Count
+        Department = ($matches.department -join '; ')
+        ValidRosterIdentity = ($matches.Count -eq 1)
+    }
+}
+
+$report | Format-Table -AutoSize
+```
+
+Expected and learner-reported: four rows, all with RosterMatches 1 and ValidRosterIdentity True. Format-Table changes presentation only.
+
+Display invalid identities, then display only the application group's members:
+
+```powershell
+$report | Where-Object {
+    $_.ValidRosterIdentity -eq $false
+}
+
+$report | Where-Object {
+    $_.Group -eq 'AFT-APP-Expense-Submitters'
+} | Format-Table -AutoSize
+```
+
+Expected and reported: no invalid rows; two Submitters rows. Neither filter changes the report or directory.
+
+Write the report to the temporary folder, display its path, then read it back to verify the saved rows:
+
+```powershell
+$reportPath = Join-Path $env:TEMP 'aft-day17-expected-membership.csv'
+$report | Export-Csv -LiteralPath $reportPath -NoTypeInformation
+$reportPath
+
+$reloadedReport = @(Import-Csv -LiteralPath $reportPath)
+$reloadedReport | Format-Table -AutoSize
+$reloadedReport.Count
+```
+
+Join-Path combines the temporary-folder path with the filename. Export-Csv writes the local file and overwrites it if it already exists; -NoTypeInformation omits type metadata. Import-Csv reads the resulting file. Expected and reported: four rows followed by count 4. These commands make no Entra changes.
