@@ -14,3 +14,9 @@ From Week 3, integrate the assigned short NIST reading and use the [assessment t
 - Keep deliberate troubleshooting errors confined to clearly labeled practice fixtures.
 
 The current development branch may have a `codex/` prefix; completed, reviewed updates are published to `main` as authorized by the owner. If branch protection requires a pull request, use a draft unless instructed otherwise.
+
+## Practical depth and command reference
+
+Keep assigned reading alongside the lesson, not as a lab prerequisite. Where applicable, labs should develop a new operational skill or require evidence-led investigation. Provide the business requirement and acceptance criteria before revealing a troubleshooting solution. Avoid repetitive add/remove exercises whose answer is fully disclosed; label unavoidable setup and guided configuration honestly. Do not manufacture incidents or add complexity just to lengthen a lab. Preserve syllabus scope and use actual Entra observations wherever available.
+
+Save complete learner-executed PowerShell commands in notes/powershell-reference.md, explaining their parameters, purpose, expected output, observed result and file or directory changes. A guided success is not independent proficiency.

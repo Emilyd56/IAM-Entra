@@ -57,7 +57,7 @@ Zero Trust assessment: Group purpose/owner/member matrix and first control asses
 - [x] **Day 16:** Build department and app-access groups (guided; learner-reported, see Week 3 journal)
 - [x] **Day 17:** Report membership with PowerShell and Graph (guided; learner-reported, see Week 3 journal)
 - [x] **Day 18:** Assess membership authority and permitted/denied group changes
-- [ ] **Day 19:** Correct a wrong group assignment
+- [x] **Day 19:** Correct a wrong group assignment (guided configuration exercise; independent troubleshooting not demonstrated)
 - [ ] **Day 20:** Publish group/owner matrix and first control assessment
 - [ ] **Day 21:** Optional: explain membership sources
 

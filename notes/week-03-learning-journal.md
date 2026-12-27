@@ -42,3 +42,9 @@ Completed with guidance, based on learner reports. In the live Entra lab, AFT-LA
 | Owner-removal audit | Learner confirmed event appeared |
 
 The temporary delegation ended. Maya and Sam remain members of the test group. Negative results establish portal restrictions, not submitted API denials. The successful member addition and audit observation establish a live delegated operation. No application authorization or enterprise-wide control effectiveness is claimed. Audit timestamps and screenshots were not supplied; the evidence is learner-reported. See ../audit/AFT-ZT-003.md for the scoped assessment.
+
+## Day 19: correction of a seeded wrong-group assignment
+
+All checkpoints passed according to the learner. AFT-LAB-Expense-Submitters and AFT-LAB-Expense-Submitters-Legacy had distinct object IDs. Maya was initially a direct member of Legacy and absent from the current test group. The learner added Maya to the current test group and removed her from Legacy. Current contains Maya; Legacy is empty. Existing Finance and Expense Submitters memberships remained unchanged. Both addition and removal audit events were observed. The two test groups were retained for Day 20.
+
+This was a deliberately seeded live directory exercise, not a production incident or application-access test. The instructor disclosed the error and prescribed the correction. It demonstrates guided membership editing, ID comparison and verification, not independent troubleshooting. The learner reported little new learning because the steps repeated familiar operations. Further troubleshooting proficiency remains to be demonstrated; do not inflate this exercise into an independent investigation.

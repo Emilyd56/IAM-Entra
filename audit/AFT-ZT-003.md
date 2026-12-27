@@ -27,3 +27,9 @@ Conclusion: effective for the tested portal ownership scope, with no gap observe
 Temporary owner removal was completed and retested. Administrator ownership remained; test-group members Maya and Sam were retained. No membership removal or application-session revocation was tested. Removing a group owner was not treated as removing group membership. The risk addressed is unauthorized distribution of access through membership management, but these test groups do not demonstrate actual application exposure.
 
 Next: Day 19 wrong-group assignment troubleshooting; Day 20 integrate the matrix and handover. Overall case remains in progress. This is guided completion, not independently demonstrated proficiency.
+
+## Day 19 follow-up
+
+Learner-reported completion: distinct current/legacy test-group IDs; seeded direct membership identified; Maya added to current and removed from Legacy; original department and submission memberships preserved; both audit events observed. Legacy is empty and current contains Maya. No resource authorization was tested. No raw audit evidence or exact execution time was supplied.
+
+The cause was the instructor's deliberate seed. The scenario illustrates a potential wrong-assignment risk but establishes no actual application exposure. The correction changed only the two test-group membership relationships, preserving the directory objects. This was fully guided and does not demonstrate independent root-cause analysis. Case remains in progress pending Day 20 inventory and handover.
