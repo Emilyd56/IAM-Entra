@@ -25,3 +25,20 @@ The learner reported successful PowerShell fixture validation: four expected mem
 ## Delivery preference
 
 Use a focused theme and numbered mechanism explanations, followed by concrete hands-on steps. Keep assigned reading alongside the session rather than gating or interrupting the lab. Use Entra practical work where applicable; retain the syllabus's explicit PowerShell and Graph tasks on automation days. Ask for observed outcomes at meaningful checkpoints.
+
+## Day 18: group ownership and delegated membership changes
+
+Completed with guidance, based on learner reports. In the live Entra lab, AFT-LAB-Group-Delegation initially contained Maya and was owned by the existing administrator. The group has no planned application or resource assignments.
+
+| Check | Observed |
+|---|---|
+| aft-learner before ownership | Add members disabled |
+| aft-learner after being added as owner | Successfully added ENG-101 (Sam) |
+| aft-learner against AFT-DEPT-Finance | Add members unavailable |
+| Test-group membership | Maya and Sam present |
+| Member-addition audit | Learner confirmed aft-learner as actor |
+| Administrator removes temporary aft-learner ownership | Completed; administrator retained as owner |
+| Fresh learner session after removal | Add members disabled again |
+| Owner-removal audit | Learner confirmed event appeared |
+
+The temporary delegation ended. Maya and Sam remain members of the test group. Negative results establish portal restrictions, not submitted API denials. The successful member addition and audit observation establish a live delegated operation. No application authorization or enterprise-wide control effectiveness is claimed. Audit timestamps and screenshots were not supplied; the evidence is learner-reported. See ../audit/AFT-ZT-003.md for the scoped assessment.

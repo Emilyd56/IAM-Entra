@@ -4,7 +4,7 @@ This register begins with the Week 3 curriculum revision. It records assessment 
 
 | Case | Curriculum | Question / deliverable | Execution state | Conclusion | Evidence |
 |---|---|---|---|---|---|
-| AFT-ZT-003 | Week 3 | Who can change group-based access, and where is expense authorization enforced? | Planned | Not tested | None yet |
+| AFT-ZT-003 | Week 3 | Who can change group-based access, and where is expense authorization enforced? | In progress | Effective for tested portal ownership scope; API denials and application enforcement not tested | [AFT-ZT-003](../audit/AFT-ZT-003.md) |
 
 Add subsequent cases as work begins. Use execution states planned, in progress, assessed, remediation in progress, or retested. Conclusions are effective for tested scope, gap observed, not tested, or not applicable with rationale. An assessed case may still contain untested elements; identify them in its report.
 
